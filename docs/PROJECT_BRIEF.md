@@ -3,7 +3,6 @@
 ## Project identity
 
 **Project:** Soft Robotic Glove Controller  
-**Institution:** Sultan Qaboos University  
 **Domain:** Mechatronics, embedded systems, feedback control, and electropneumatics  
 **Portfolio scope:** Public summary of a bench-stage engineering prototype
 

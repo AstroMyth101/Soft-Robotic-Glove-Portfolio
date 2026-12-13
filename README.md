@@ -1,8 +1,6 @@
 # Soft Robotic Glove Portfolio
 
-![Soft Robotic Glove Portfolio banner](assets/linkedin-thumbnail.jpg)
-
-Public engineering portfolio for a **soft robotic glove controller** developed at **Sultan Qaboos University (SQU)**.
+Public engineering portfolio for a **soft robotic glove controller**.
 
 This repository documents the control architecture, wiring, firmware variants, bench validation, and analysis tools.
 
@@ -142,8 +140,7 @@ These constraints follow from the shared pneumatic circuit and cannot be removed
 
 ---
 
-## Author
+## Public portfolio maintainer
 
-**Rashid Al-Ma'awali**  
-Mechatronics Engineering Student, Sultan Qaboos University  
+**AstroMyth**  
 GitHub: [AstroMyth101](https://github.com/AstroMyth101)
